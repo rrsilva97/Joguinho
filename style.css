@@ -1,0 +1,64 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #ffe6f0; /* baby light pink */
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start; /* move game slightly down */
+  padding-top: 50px; /* extra space from top */
+}
+
+#homepage, #gameArea {
+  padding: 50px;
+}
+
+.home-img {
+  width: 200px;
+  margin: 20px auto;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  border: none;
+  background: #ffb6c1;
+  font-size: 16px;
+}
+
+button:hover {
+  background: #ff91af;
+}
+
+.game-box {
+  margin: 20px auto;
+  padding: 20px;
+  max-width: 500px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #ccc;
+}
+
+#answer {
+  padding: 20px;
+  font-size: 24px; /* bigger text */
+  width: 80%;
+  max-width: 500px;
+  border-radius: 8px;
+  border: 2px solid #ccc;
+  text-align: center;
+}
+
+.score {
+  font-size: 20px;
+  margin-top: 10px;
+}
+
+.sticker {
+  font-size: 40px;
+  margin: 10px;
+}

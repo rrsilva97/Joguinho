@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Japanese Mini-Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Homepage -->
+  <div id="homepage">
+    <h1>🎌 Joguinho de Japonês 🎌</h1>
+    <img src="images/coelhinhos.jpg" alt="coelhinhos" class="home-img">
+    <p>Feito para a Sara 🌸</p>
+    <button id="startBtn">Start Game</button>
+  </div>
+
+  <!-- Game Area -->
+  <div id="gameArea" style="display: none;">
+    <h2 id="sentence">Press Start to begin</h2>
+    <input type="text" id="answer">
+    <div>
+      <button onclick="checkAnswer()">Submit</button>
+    </div>
+    <p class="score">Score: <span id="score">0</span></p>
+    <div id="stickers"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
